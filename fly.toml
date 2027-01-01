@@ -1,10 +1,10 @@
-# fly.toml app configuration file generated for radvingetaway on 2027-01-01T13:58:39Z
+# fly.toml app configuration file generated for radvingetaway on 2027-01-01T14:24:42Z
 #
 # See https://docs.fly.io/reference/configuration for information about how to use this file.
 #
 
 app = 'radvingetaway'
-primary_region = 'iad'
+primary_region = 'fra'
 
 [build]
 [env]
@@ -23,6 +23,6 @@ primary_region = 'iad'
   min_machines_running = 1
 
 [[vm]]
-  memory = '512mb'
+  memory = '2gb'
   cpu_kind = 'shared'
-  cpus = 1
+  cpus = 2
